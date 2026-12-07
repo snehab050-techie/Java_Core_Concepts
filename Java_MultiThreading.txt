@@ -1,12 +1,4 @@
 
-Thread
--------
-
-Thread is the smallest execution unit in a program
-
-OR
-
-Thread is a worker that performs a task inside our application
 
 Process
 --------
