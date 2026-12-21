@@ -3,3 +3,21 @@ Rate Limiting is a technique used to restrict the number of API requests a clien
 In simple words:
 
 It controls how many times a user can call an API within a given time.
+
+------------------------
+
+1. What is Rate Limiting in APIs?
+
+Imagine we have a Java Spring Boot application with an API:
+
+GET /api/employees
+
+Normally, a user calls this API to get employee details.
+
+Now imagine one user calls this API 10,000 times within one minute.
+
+What happens?
+- Our server receives too many requests.
+- Server resources (CPU, memory, database connections) get consumed.
+- Other genuine users may experience slow responses.
+- Our application might become unavailable.
