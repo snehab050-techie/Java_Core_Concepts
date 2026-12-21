@@ -6,7 +6,7 @@ It controls how many times a user can call an API within a given time.
 
 ------------------------
 
-1. What is Rate Limiting in APIs?
+1. What is Rate Limiting in APIs
 
 Imagine we have a Java Spring Boot application with an API:
 
@@ -21,3 +21,9 @@ What happens?
 - Server resources (CPU, memory, database connections) get consumed.
 - Other genuine users may experience slow responses.
 - Our application might become unavailable.
+
+We need something to control the number of requests coming into our API.
+
+That's where Rate Limiting comes in.
+
+2. Real World Example
