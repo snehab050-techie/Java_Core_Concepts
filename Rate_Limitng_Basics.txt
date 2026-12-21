@@ -1,0 +1,5 @@
+Rate Limiting is a technique used to restrict the number of API requests a client can make within a specific time period.
+
+In simple words:
+
+It controls how many times a user can call an API within a given time.
