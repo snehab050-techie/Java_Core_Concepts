@@ -27,3 +27,11 @@ We need something to control the number of requests coming into our API.
 That's where Rate Limiting comes in.
 
 2. Real World Example
+
+Imagine we are withdrawing money from an ATM.
+
+Suppose the bank allows only 5 withdrawal attempts within 10 minutes.
+
+If we try for the sixth time within those 10 minutes, the bank temporarily blocks another attempt.
+
+API Rate Limiting works similarly.
