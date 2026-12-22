@@ -64,3 +64,10 @@ JSON Response:
 HTTP 429 is the standard HTTP status code used when a client sends too many requests within a given time.
 
 The server can also send a Retry-After header to tell the client when to retry.
+
+Why do we need Rate Limiting?
+---------------------------
+Prevent server overload - Avoid too many requests hitting the server
+Prevent abuse - Stop users or bots from repeatedly calling APIs
+Protect database - Reduce unnecessary database queries
+Fair usage - Give all users a reasonable share of resources
