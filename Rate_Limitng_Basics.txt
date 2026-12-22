@@ -46,3 +46,21 @@ Time window - 1 minute
 
 Request 1 to 5 will allowed - 200 OK
 Request 6 will be rejected - 429 Too Many Requests
+
+The user must wait until the rate-limit window allows more requests.
+
+What is HTTP 429 ?
+--------------------
+
+When a client exceeds the allowed request limit, the API returns: 429 - Too Many Requests
+
+JSON Response:
+
+{
+  "status": 429,
+  "message": "Too many requests. Please try again later."
+}
+
+HTTP 429 is the standard HTTP status code used when a client sends too many requests within a given time.
+
+The server can also send a Retry-After header to tell the client when to retry.
