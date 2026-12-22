@@ -35,3 +35,14 @@ Suppose the bank allows only 5 withdrawal attempts within 10 minutes.
 If we try for the sixth time within those 10 minutes, the bank temporarily blocks another attempt.
 
 API Rate Limiting works similarly.
+
+Let's take an API example:
+
+API Rate Limit Configuration
+
+API endpoint - /api/login
+Allowed requests - 5 requests
+Time window - 1 minute
+
+Request 1 to 5 will allowed - 200 OK
+Request 6 will be rejected - 429 Too Many Requests
