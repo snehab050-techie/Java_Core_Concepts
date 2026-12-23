@@ -80,4 +80,15 @@ The important Rate Limiting Algorithms
 3. Token bucket - Users consume tokens for each request; tokens refill over time
 4. Leaky bucket - Processes requests at a controlled, steady rate
 
+Token Bucket Algorithm
+-------------------------
+
+Imagine a bucket that can hold 5 tokens.
+
+- Initially, the bucket has 5 tokens.
+- Every API request consumes 1 token.
+- When all tokens are consumed, new requests are rejected.
+- Tokens are added back over time.
+
+This allows a user to make a few requests quickly while still controlling the overall request rate.
 
