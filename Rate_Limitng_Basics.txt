@@ -92,3 +92,18 @@ Imagine a bucket that can hold 5 tokens.
 
 This allows a user to make a few requests quickly while still controlling the overall request rate.
 
+How is Rate Limiting implemented in Spring Boot?
+-------------------
+
+One popular Java library is Bucket4j.
+
+It provides token-bucket-based rate limiting.
+
+The basic idea is:
+
+1. Add Bucket4j dependency.
+2. Configure the maximum number of tokens.
+3. Consume one token whenever an API is called.
+4. If a token is available, allow the request.
+5. Otherwise, return HTTP 429.
+
