@@ -107,3 +107,8 @@ The basic idea is:
 4. If a token is available, allow the request.
 5. Otherwise, return HTTP 429.
 
+We can implement Rate Limiting at different levels:
+
+- API Gateway
+- Application filters/interceptors
+- Reverse proxy
