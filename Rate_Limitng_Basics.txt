@@ -71,3 +71,13 @@ Prevent server overload - Avoid too many requests hitting the server
 Prevent abuse - Stop users or bots from repeatedly calling APIs
 Protect database - Reduce unnecessary database queries
 Fair usage - Give all users a reasonable share of resources
+
+The important Rate Limiting Algorithms
+---------------------
+
+1. Fixed Window
+2. Sliding Window
+3. Token bucket
+4. Leaky bucket
+
+
