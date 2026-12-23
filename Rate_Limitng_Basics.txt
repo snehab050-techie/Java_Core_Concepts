@@ -75,9 +75,9 @@ Fair usage - Give all users a reasonable share of resources
 The important Rate Limiting Algorithms
 ---------------------
 
-1. Fixed Window
-2. Sliding Window
-3. Token bucket
-4. Leaky bucket
+1. Fixed Window - Allows a fixed number of requests within a fixed time window
+2. Sliding Window - Tracks requests over a continuously moving time period
+3. Token bucket - Users consume tokens for each request; tokens refill over time
+4. Leaky bucket - Processes requests at a controlled, steady rate
 
 
